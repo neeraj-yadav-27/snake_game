@@ -63,17 +63,6 @@ section {
 .btn:hover {
   transform: scale(1.1);
 }
-/* --- Header Styles --- */
-
-.title {
-  /* Uses the primary text color defined in your root variables */
-  color: var(--text-primary-color);
-  font-size: 2.5rem; /* Large and prominent */
-  margin: 0;
-
-  /* Adds a subtle shadow for a modern, embossed look on the dark background */
-  text-shadow: 0 1px 1px rgba(0, 0, 0, 0.7), 0 0 1px var(--text-primary-color);
-}
 
 section {
   padding: var(--space-2xl);
